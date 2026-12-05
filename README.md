@@ -18,8 +18,7 @@ An online store with cash-on-delivery checkout for a handmade crafts brand that 
 A self-hosted tool that answers Instagram comments and DMs from keyword rules, in Arabic or English.  
 `Node.js` `PostgreSQL` `Meta Graph API` `Docker` `Coolify`
 
-Both repositories are private. The case studies (problem, solution, process, stack) are on my portfolio.
-<!-- TODO: add the portfolio link here once it's deployed -->
+Both repositories are private. The case studies (problem, solution, process, stack) are on my portfolio: **[abdelhadisayoud.github.io](https://abdelhadisayoud.github.io)**
 
 ---
 
@@ -58,4 +57,4 @@ Both repositories are private. The case studies (problem, solution, process, sta
 
 #### Contact
 
-[Email](mailto:sayoud.abdelhadii@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdelhadi-sayoud-239109249/)
+[Portfolio](https://abdelhadisayoud.github.io) · [Email](mailto:sayoud.abdelhadii@gmail.com) · [LinkedIn](https://www.linkedin.com/in/abdelhadi-sayoud-239109249/)
